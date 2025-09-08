@@ -1,19 +1,42 @@
 ﻿// lab0.cpp : Этот файл содержит функцию "main". Здесь начинается и заканчивается выполнение программы.
 //
 
-#include <iostream>
+﻿#include <iostream>
+#include <fstream>  
+#include <string> 
+
 using namespace std;
-int main()
-{
-    cout << "Hello World!\n";
-    int a;
-    cin >> a;
-    return 1;
+
+struct tube {
+    string Name;
+    float KM;
+    int MM;
+    bool CHECK;
+
+};
+
+struct KS {
+    string Name1;
+    int KC;
+    int KCV;
+    float EFFECT;
+};
+
+void menu() {
+    tube T;
+    KS K;
+
+    while (true) {
+        cout << "1. Добавить трубу" << endl;
+        cout << "2. Добавить КС" << endl;
+        cout << "3. Просмотр всех объектов" << endl;
+        cout << "4. Редактировать трубу" << endl;
+        cout << "5. Редактировать КС" << endl;
+        cout << "6. Сохранить данные " << endl;
+        cout << "7. Загрузить данные " << endl;
+        cout << "8. Выход" << endl;
+    }
 }
-
-
-
-
 // Запуск программы: CTRL+F5 или меню "Отладка" > "Запуск без отладки"
 // Отладка программы: F5 или меню "Отладка" > "Запустить отладку"
 
